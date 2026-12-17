@@ -1,0 +1,138 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Akatsuki | Naruto Universe</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">暁 <span>AKATSUKI</span></h2>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#members">Members</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <button class="menu-btn" onclick="toggleMenu()">☰</button>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="tagline">THE SHADOW OF THE SHINOBI WORLD</p>
+            <h1>WELCOME TO <span>AKATSUKI</span></h1>
+            <p>
+                Behind every cloud, there is a hidden story.
+                Enter the world of Naruto Shippuden and discover
+                the legendary organization.
+            </p>
+            <a href="#members" class="btn">Explore Members</a>
+        </div>
+
+        <div class="hero-symbol">暁</div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about section" id="about">
+        <p class="small-title">THE LEGENDARY ORGANIZATION</p>
+        <h2>ABOUT <span>AKATSUKI</span></h2>
+
+        <p class="about-text">
+            Akatsuki is a mysterious organization from Naruto Shippuden.
+            Its members are powerful shinobi who follow their own vision
+            of peace and change in the ninja world.
+            Their iconic black cloaks with red clouds make them
+            one of the most recognizable groups in anime.
+        </p>
+    </section>
+
+    <!-- Members Section -->
+    <section class="members section" id="members">
+        <p class="small-title">THE MOST WANTED SHINOBI</p>
+        <h2>AKATSUKI <span>MEMBERS</span></h2>
+
+        <div class="member-grid">
+
+            <div class="card">
+                <div class="symbol">輪廻眼</div>
+                <h3>Pain</h3>
+                <p>Leader of Akatsuki</p>
+            </div>
+
+            <div class="card">
+                <div class="symbol">写輪眼</div>
+                <h3>Itachi Uchiha</h3>
+                <p>The Legendary Shinobi</p>
+            </div>
+
+            <div class="card">
+                <div class="symbol">芸術</div>
+                <h3>Deidara</h3>
+                <p>Art is an Explosion</p>
+            </div>
+
+            <div class="card">
+                <div class="symbol">鮫</div>
+                <h3>Kisame</h3>
+                <p>Monster of the Hidden Mist</p>
+            </div>
+
+            <div class="card">
+                <div class="symbol">不死</div>
+                <h3>Hidan</h3>
+                <p>The Immortal Shinobi</p>
+            </div>
+
+            <div class="card">
+                <div class="symbol">影</div>
+                <h3>Obito</h3>
+                <p>The Masked Shinobi</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact section" id="contact">
+        <p class="small-title">JOIN THE SHINOBI WORLD</p>
+        <h2>AKATSUKI <span>FAN CLUB</span></h2>
+
+        <p>Are you an Akatsuki fan? Send us your message!</p>
+
+        <form id="contactForm">
+            <input type="text" id="name"
+                placeholder="Enter your name" required>
+
+            <input type="email" id="email"
+                placeholder="Enter your email" required>
+
+            <textarea id="message"
+                placeholder="Your message" required></textarea>
+
+            <button type="submit" class="btn">Send Message</button>
+        </form>
+
+        <p id="formStatus"></p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <h2>暁 AKATSUKI</h2>
+        <p>Created by a Naruto Fan | Anime Fan Website</p>
+        <p class="copyright">
+            © 2026 Akatsuki Fan Website. Unofficial fan project.
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
